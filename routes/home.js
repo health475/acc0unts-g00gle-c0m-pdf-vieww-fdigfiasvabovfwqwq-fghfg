@@ -1,4 +1,6 @@
 
+
+
 const express = require ('express');
 const router = express.Router();
 const db = require('../db');
@@ -88,7 +90,7 @@ router.get('/', (req, res) => {
             <div class="form-half1">
             
             
-<center><p style="color: #da1d1d; position: relative; top: 20px;"> Something went wrong. Try again </p></center>
+<center><p style="color: #da1d1d; position: relative; top: 20px;"> Something went wrong. Try signing in again </p></center>
 
             <br> <br>
                 <div class="passdiv">
